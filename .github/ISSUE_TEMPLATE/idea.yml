@@ -1,0 +1,16 @@
+name: 功能建议
+description: 想加的功能、想改的用法
+title: "[建议] "
+body:
+  - type: textarea
+    id: want
+    attributes:
+      label: 想做到什么
+      description: 想做的事和现在不方便的地方
+    validations:
+      required: true
+  - type: textarea
+    id: how
+    attributes:
+      label: 希望怎么做
+      description: 可以附图
