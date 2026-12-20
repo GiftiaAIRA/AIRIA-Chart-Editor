@@ -1,0 +1,37 @@
+name: 问题反馈
+description: 程序出错、显示不对、操作和预期不一样
+title: "[问题] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        请先在程序里点「帮助 → 反馈问题…」保存反馈文件，再填下面的表，把文件拖进最后的附件框。
+  - type: input
+    id: version
+    attributes:
+      label: AIRIA 版本
+      description: 「帮助 → 关于」里能看到，例如 v0.1 内测
+    validations:
+      required: true
+  - type: textarea
+    id: did
+    attributes:
+      label: 做了什么
+      description: 一步一步写，别人照着做能遇到同样的问题最好
+    validations:
+      required: true
+  - type: textarea
+    id: saw
+    attributes:
+      label: 看到了什么
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 期望是什么
+  - type: textarea
+    id: files
+    attributes:
+      label: 附件
+      description: 反馈文件（.zip）、截图；和谱面有关的请附上谱面
